@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RefitSourceCodeGeneratorProblem.Tests/RefitSourceCodeGeneratorProblem.Tests.csproj" />
+  <Project Path="RefitSourceCodeGeneratorProblem/RefitSourceCodeGeneratorProblem.csproj" />
+</Solution>
